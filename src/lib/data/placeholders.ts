@@ -89,6 +89,14 @@ export type Video = {
 /** Vídeos reais. Ex: { id: "v1", youtubeId: "AbCdEfGhIjK", category: "ugc", niche: "review", title: { pt: "...", en: "..." } } */
 export const videos: Video[] = [
   {
+    id: "v18",
+    youtubeId: "zAmIWU9-HLc",
+    category: "ugc",
+    niche: "review",
+    title: { pt: "Zoss · óculos de sol UV400", en: "Zoss · UV400 sunglasses" },
+    thumb: "/images/videos/zoss-oculos.jpg",
+  },
+  {
     id: "v17",
     youtubeId: "6_dTBDnSOLU",
     category: "ugc",
