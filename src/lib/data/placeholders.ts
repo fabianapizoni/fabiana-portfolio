@@ -276,7 +276,9 @@ export const ugcPhotoPlaceholderCount = 9;
 // Prints de resultado (vazio = mostra caixas de placeholder)
 // ---------------------------------------------------------------------------
 
-export const resultPrints: { src: string; alt: string }[] = [];
+export const resultPrints: { src: string; alt: string }[] = [
+  { src: "/images/feedbacks/zoss-aprovacao.jpg", alt: "Mensagem da equipe Zoss aprovando os 3 vídeos" },
+];
 
 // ---------------------------------------------------------------------------
 // Comportamento
@@ -286,7 +288,7 @@ export const settings = {
   /** Mostra o banner fechável no topo. */
   showTopBanner: true,
   /** Mostra a seção de feedbacks (depoimentos de marcas). Ligue quando tiver depoimentos. */
-  showFeedbacks: false,
+  showFeedbacks: true,
   /** Mostra o número de marcas atendidas abaixo da capa. */
   showBrandsCount: false,
   /** Mostra a seção Estúdio & qualidade técnica. */

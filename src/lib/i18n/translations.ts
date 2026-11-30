@@ -176,13 +176,15 @@ const pt = {
 
   feedbacks: {
     eyebrow: "Feedbacks",
-    title: "[O que as marcas dizem]",
+    title: "O que as marcas dizem",
     prev: "Anterior",
     next: "Próximo",
     testimonials: [
-      { quote: "[Depoimento de uma marca parceira.]", author: "[Nome]", brand: "[Marca]" },
-      { quote: "[Depoimento de uma marca parceira.]", author: "[Nome]", brand: "[Marca]" },
-      { quote: "[Depoimento de uma marca parceira.]", author: "[Nome]", brand: "[Marca]" },
+      {
+        quote: "Seus 3 vídeos foram aprovados ✅ Muito obrigada pelo capricho.",
+        author: "Equipe Zoss",
+        brand: "Zoss · óculos de sol",
+      },
     ],
     printsTitle: "Prints de resultado",
     printPlaceholder: "[Print de resultado]",
@@ -407,13 +409,15 @@ const en: Translations = {
 
   feedbacks: {
     eyebrow: "Feedback",
-    title: "[What brands say]",
+    title: "What brands say",
     prev: "Previous",
     next: "Next",
     testimonials: [
-      { quote: "[Testimonial from a partner brand.]", author: "[Name]", brand: "[Brand]" },
-      { quote: "[Testimonial from a partner brand.]", author: "[Name]", brand: "[Brand]" },
-      { quote: "[Testimonial from a partner brand.]", author: "[Name]", brand: "[Brand]" },
+      {
+        quote: "Your 3 videos were approved ✅ Thank you so much for the care you put into them.",
+        author: "Zoss team",
+        brand: "Zoss · sunglasses",
+      },
     ],
     printsTitle: "Result screenshots",
     printPlaceholder: "[Result screenshot]",
