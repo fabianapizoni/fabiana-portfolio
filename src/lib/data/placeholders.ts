@@ -89,6 +89,14 @@ export type Video = {
 /** Vídeos reais. Ex: { id: "v1", youtubeId: "AbCdEfGhIjK", category: "ugc", niche: "review", title: { pt: "...", en: "..." } } */
 export const videos: Video[] = [
   {
+    id: "v19",
+    youtubeId: "5mC-2_n42JU",
+    category: "ugc",
+    niche: "skincare",
+    title: { pt: "Medicube · AGE-R, as bolinhas que derretem na pele", en: "Medicube · AGE-R, the beads that melt into skin" },
+    thumb: "/images/videos/medicube-ager.jpg",
+  },
+  {
     id: "v18",
     youtubeId: "zAmIWU9-HLc",
     category: "ugc",
