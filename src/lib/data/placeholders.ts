@@ -93,7 +93,7 @@ export const videos: Video[] = [
     youtubeId: "5mC-2_n42JU",
     category: "ugc",
     niche: "skincare",
-    title: { pt: "Medicube · AGE-R, as bolinhas que derretem na pele", en: "Medicube · AGE-R, the beads that melt into skin" },
+    title: { pt: "Medicube · creme AGE-R", en: "Medicube · AGE-R cream" },
     thumb: "/images/videos/medicube-ager.jpg",
   },
   {
