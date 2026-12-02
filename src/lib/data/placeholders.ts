@@ -89,6 +89,14 @@ export type Video = {
 /** Vídeos reais. Ex: { id: "v1", youtubeId: "AbCdEfGhIjK", category: "ugc", niche: "review", title: { pt: "...", en: "..." } } */
 export const videos: Video[] = [
   {
+    id: "v20",
+    youtubeId: "O6CYY5oGpp8",
+    category: "ugc",
+    niche: "skincare",
+    title: { pt: "Celimax · Retinal Shot na área dos olhos", en: "Celimax · Retinal Shot for the eye area" },
+    thumb: "/images/videos/celimax-retinal-olhos.jpg",
+  },
+  {
     id: "v19",
     youtubeId: "5mC-2_n42JU",
     category: "ugc",
